@@ -1,0 +1,28 @@
+{
+  "url": "https://authorized-partner.vercel.app/register",
+  "user_data": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "1234567890",
+    "password": "SecurePass123!",
+    "confirm_password": "SecurePass123!",
+    "agency_name": "ABC Education Agency",
+    "role_in_agency": "Director",
+    "agency_email": "contact@abcagency.com",
+    "website": "www.abcagency.com",
+    "address": "123 Main St, City, Country",
+    "region_of_operation": ["Australia", "Canada"],
+    "years_of_experience": "5 years",
+    "students_recruited_annually": "500",
+    "focus_area": "Undergraduate admissions to Canada",
+    "success_metrics": "90",
+    "services_provided": ["Career Counseling", "Admission Applications"],
+    "business_registration_number": "REG123456",
+    "preferred_countries": ["Canada", "Australia"],
+    "preferred_institution_types": ["Universities", "Colleges"],
+    "certification_details": "ICEF Certified Education Agent",
+    "business_documents": ["/path/to/company_registration.pdf", "/path/to/educational_certificates.pdf"]
+  },
+  "headless": false
+}
